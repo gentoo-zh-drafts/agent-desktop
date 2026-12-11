@@ -1,8 +1,6 @@
 name: Create distfiles
 run-name: agent-desktop ${{ inputs.version || 'latest' }}
 on:
-  schedule:
-    - cron: '29 3 * * *'
   workflow_dispatch:
     inputs:
       version:
